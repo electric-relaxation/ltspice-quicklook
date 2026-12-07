@@ -1,0 +1,7 @@
+* DC sweep
+V1 a 0 0
+R1 a k 100
+D1 k 0 D
+.model D D
+.dc V1 -1 5 0.01
+.end

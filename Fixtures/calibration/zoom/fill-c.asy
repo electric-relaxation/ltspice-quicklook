@@ -1,0 +1,6 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -32 -32 32 32
+SYMATTR Prefix X
+PIN -32 0 NONE 0
+PINATTR PinName A

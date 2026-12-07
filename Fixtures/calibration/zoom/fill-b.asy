@@ -1,0 +1,5 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -32 -32 32 32
+PIN -32 0 LEFT 8
+PINATTR PinName A

@@ -1,0 +1,15 @@
+.DS_Store
+*.xcodeproj/
+build/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.zip
+Fixtures/out/
+
+# LTspice captures of personal/work schematics (kept local)
+Fixtures/reference/lt8362.png
+Fixtures/reference/LT8570-1-current-step.png
+Fixtures/reference/Draft1.png
+Fixtures/reference/snap.log

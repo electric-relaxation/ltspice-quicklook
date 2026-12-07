@@ -1,0 +1,5 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -32 -32 32 32
+PIN -32 0 NONE 0
+PINATTR PinName A

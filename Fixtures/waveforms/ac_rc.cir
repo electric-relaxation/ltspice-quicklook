@@ -1,0 +1,8 @@
+* RC low-pass AC
+V1 in 0 AC 1
+R1 in out 1k
+C1 out 0 100n
+R2 out out2 1k
+C2 out2 0 100n
+.ac dec 50 10 1meg
+.end

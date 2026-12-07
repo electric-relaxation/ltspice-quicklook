@@ -1,0 +1,8 @@
+* Stepped transient
+V1 in 0 PULSE(0 5 0 1u 1u 2m 4m)
+R1 in out {R}
+C1 out 0 1u
+.param R=1k
+.step param R 1k 3k 1k
+.tran 0 6m 0 10u
+.end

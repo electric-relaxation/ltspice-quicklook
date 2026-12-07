@@ -1,0 +1,6 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -64 -48 64 48
+TEXT 0 0 Center 2 ADI
+PIN -64 0 NONE 0
+PINATTR PinName A
