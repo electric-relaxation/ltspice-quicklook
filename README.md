@@ -17,6 +17,14 @@ A macOS Quick Look extension that previews LTspice files the way LTspice draws t
 | [![Finder Quick Look showing an LT8362 circuit schematic](Assets/ltspice-schematic-preview.png)](Assets/ltspice-schematic-preview.png) | [![Finder Quick Look plotting the output voltage V(out) and enable voltage V(en) over time](Assets/ltspice-plot-preview.png)](Assets/ltspice-plot-preview.png) |
 
 ## Install
+
+On macOS 14 or later, download the **LTspice-Quick-Look** ZIP under **Assets** on the
+[latest GitHub release](https://github.com/electric-relaxation/ltspice-quicklook/releases/latest).
+Unzip it, move **LTspice Quick Look.app** to **Applications**, and open it once.
+Then select an LTspice file in Finder and press **Space** to preview it.
+
+### Build from source
+
 Requires Xcode, [XcodeGen](https://github.com/yonaskolb/XcodeGen) and an Apple Development certificate
 (team set in `project.yml`).
 
