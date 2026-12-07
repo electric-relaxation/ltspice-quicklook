@@ -10,6 +10,12 @@ A macOS Quick Look extension that previews LTspice files the way LTspice draws t
 - **`.plt` plot settings** show the saved plot when a `.raw` file with the same base name is in the same folder.
   Without the matching file, the preview shows the document icon and file details with a note explaining how to see the plot.
 
+## Screenshots
+
+| Schematic preview (`.asc`) | Plot preview (`.plt` and `.raw`) |
+| --- | --- |
+| [![Finder Quick Look showing an LT8362 circuit schematic](Assets/ltspice-schematic-preview.png)](Assets/ltspice-schematic-preview.png) | [![Finder Quick Look plotting the output voltage V(out) and enable voltage V(en) over time](Assets/ltspice-plot-preview.png)](Assets/ltspice-plot-preview.png) |
+
 ## Install
 Requires Xcode, [XcodeGen](https://github.com/yonaskolb/XcodeGen) and an Apple Development certificate
 (team set in `project.yml`).
